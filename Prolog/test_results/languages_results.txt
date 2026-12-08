@@ -1,0 +1,27 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/languages.pl
+
+?- speaks(mary,L).
+L = russian
+L = english
+
+?- speaks(Person,english).
+Person = bob
+Person = mary
+
+?- talkswith(bob,allen).
+false
+
+?- talkswith(Who,allen).
+Who = mary
+
+?- talkswith(mary,bob).
+true
+
+?- talkswith(Person1,Person2).
+Person1 = allen, Person2 = mary
+Person1 = bob, Person2 = mary
+Person1 = mary, Person2 = allen
+Person1 = mary, Person2 = bob
+
+Process exit code: 0

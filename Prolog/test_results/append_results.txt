@@ -1,0 +1,25 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/append.pl
+
+?- append1([english,russian],[spanish],L).
+L = [english,russian,spanish]
+
+?- append1([1,2],[3,4],L).
+L = [1,2,3,4]
+
+?- append1([],[1,2],L).
+L = [1,2]
+
+?- append1([1,2],[],L).
+L = [1,2]
+
+?- append1([],[],L).
+L = []
+
+?- append1(X,Y,[1,2,3]).
+X = [], Y = [1,2,3]
+X = [1], Y = [2,3]
+X = [1,2], Y = [3]
+X = [1,2,3], Y = []
+
+Process exit code: 0

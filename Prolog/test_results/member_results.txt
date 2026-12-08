@@ -1,0 +1,21 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/member.pl
+
+?- member1(1,[1,2,3]).
+true
+
+?- member1(3,[1,2,3]).
+true
+
+?- member1(5,[1,2,3]).
+false
+
+?- member1(X,[1,2,3]).
+X = 1
+X = 2
+X = 3
+
+?- member1(X,[]).
+false
+
+Process exit code: 0

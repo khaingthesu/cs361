@@ -1,0 +1,6 @@
+Standard ML of New Jersey [Version 2026.2; 64-bit; August 14, 2026]
+- val double = <fn> : int -> int
+val t3 = (7,8.0,"nine") : int * real * string
+stdIn:33.9 Warning: calling polyEqual
+val reverse = <fn> : ''a list -> ''a list
+- 

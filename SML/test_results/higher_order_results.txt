@@ -1,0 +1,10 @@
+Standard ML of New Jersey [Version 2026.2; 64-bit; August 14, 2026]
+- stdIn:4.9 Warning: calling polyEqual
+val apply = <fn> : (''a -> 'b) * ''a list -> 'b list
+val square = <fn> : int -> int
+val it = [4,9,16] : int list
+val double = <fn> : int -> int
+val it = [2,6,10,14] : int list
+val it = [4,9,16] : int list
+val it = [2,6,10,14] : int list
+- 

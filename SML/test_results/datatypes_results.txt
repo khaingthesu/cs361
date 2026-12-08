@@ -1,0 +1,11 @@
+Standard ML of New Jersey [Version 2026.2; 64-bit; August 14, 2026]
+- datatype Nat = Suc of Nat | Zero
+val plus = <fn> : Nat -> Nat -> Nat
+val it = Suc (Suc Zero) : Nat
+val times = <fn> : Nat -> Nat -> Nat
+val it = Suc Zero : Nat
+val natint = <fn> : Nat -> int
+val it = 3 : int
+val intnat = <fn> : int -> Nat
+val it = Suc (Suc (Suc Zero)) : Nat
+- 

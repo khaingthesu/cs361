@@ -1,0 +1,16 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/cut.pl
+
+?- f(0,X).
+X = 1
+
+?- f(3,X).
+X = 5
+
+?- f_cut(0,X).
+X = 1
+
+?- f_cut(3,X).
+X = 5
+
+Process exit code: 0

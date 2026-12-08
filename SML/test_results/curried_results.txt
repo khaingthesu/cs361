@@ -1,0 +1,10 @@
+Standard ML of New Jersey [Version 2026.2; 64-bit; August 14, 2026]
+- val exp = <fn> : int * int -> int
+val exp1 = <fn> : int -> int -> int
+val it = 8 : int
+val it = 8 : int
+val power3 = <fn> : int -> int
+val power10 = <fn> : int -> int
+val it = 9 : int
+val it = 1000 : int
+- 

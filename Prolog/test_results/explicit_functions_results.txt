@@ -1,0 +1,16 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/explicit_functions.pl
+
+?- f(0,X).
+X = 1
+
+?- f(5,X).
+X = 5
+
+?- g(3,Y).
+Y = 6
+
+?- g(10,Y).
+Y = 20
+
+Process exit code: 0

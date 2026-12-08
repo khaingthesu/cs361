@@ -1,0 +1,19 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/factorial.pl
+
+?- factorial(0,X).
+X = 1
+
+?- factorial(1,X).
+X = 1
+
+?- factorial(4,X).
+X = 24
+
+?- factorial(5,X).
+X = 120
+
+?- factorial(10,X).
+X = 3628800
+
+Process exit code: 0

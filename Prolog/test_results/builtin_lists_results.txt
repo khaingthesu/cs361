@@ -1,0 +1,35 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/builtin_lists.pl
+Source file is empty. These are built-in example queries from the original attachment.
+
+?- X = [].
+X = []
+
+?- X = [english,russian].
+X = [english,russian]
+
+?- [_,_,Y] = [1,2,3].
+Y = 3
+
+?- [X|Y] = [1,2,3].
+X = 1, Y = [2,3]
+
+?- append([1,2],[3,4],L).
+L = [1,2,3,4]
+
+?- length([1,2,3],N).
+N = 3
+
+?- reverse([1,2,3],L).
+L = [3,2,1]
+
+?- member(2,[1,2,3]).
+true
+
+?- sort([5,2,3,1],L).
+L = [1,2,3,5]
+
+?- sort([5,2,2,3,1],L).
+L = [1,2,3,5]
+
+Process exit code: 0

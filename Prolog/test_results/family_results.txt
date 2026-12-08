@@ -1,0 +1,19 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/family.pl
+
+?- p(victoria, edward7).
+true
+
+?- g(victoria, george5).
+true
+
+?- g(george5, elizabeth2).
+true
+
+?- g(X,Y).
+X = edward7, Y = george6
+X = victoria, Y = george5
+X = alexandra, Y = george6
+X = george5, Y = elizabeth2
+
+Process exit code: 0

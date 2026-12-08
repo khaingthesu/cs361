@@ -1,0 +1,19 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/logic_program.pl
+
+?- a.
+true
+
+?- b.
+true
+
+?- c.
+true
+
+?- e.
+true
+
+?- f.
+true
+
+Process exit code: 0

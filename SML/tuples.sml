@@ -1,0 +1,13 @@
+(* Tuple declarations *)
+
+val t1 = (1,2,3);
+val t2 = (4,(5.0,6));
+val t3 = (7,8.0,"nine");
+
+(* Accessing tuple components *)
+
+#1(t1);
+#1(t2);
+#2(t2);
+#2(#2(t2));
+#3(t3);

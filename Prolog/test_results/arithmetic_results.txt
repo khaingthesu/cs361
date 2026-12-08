@@ -1,0 +1,107 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/arithmetic.pl
+Source file is empty. These are built-in example queries from the original attachment.
+
+?- X = 3.
+X = 3
+
+?- X = 2.5.
+X = 2.5
+
+?- X = "Hello".
+X = "Hello"
+
+?- X is 4+5.
+X = 9
+
+?- X is 10-3.
+X = 7
+
+?- X is 4*5.
+X = 20
+
+?- X is 10/2.
+X = 5
+
+?- X is 2^3.
+X = 8
+
+?- X is 10 mod 3.
+X = 1
+
+?- X is abs(-5).
+X = 5
+
+?- X is min(3,5).
+X = 3
+
+?- X is max(3,5).
+X = 5
+
+?- X is sign(-10).
+X = -1
+
+?- X is random(10).
+X = 3
+
+?- X is sqrt(16).
+X = 4.0
+
+?- X is sin(pi/2).
+X = 1.0
+
+?- X is cos(0).
+X = 1.0
+
+?- X is tan(0).
+X = 0.0
+
+?- X is log(1).
+X = 0.0
+
+?- X is exp(1).
+X = 2.718281828459045
+
+?- 5 =:= 5.
+true
+
+?- 5 \== 3.
+true
+
+?- 5 =\= 3.
+true
+
+?- 5 > 3.
+true
+
+?- 3 < 5.
+true
+
+?- 5 >= 5.
+true
+
+?- 3 =< 5.
+true
+
+?- var(X).
+X = _18508
+
+?- nonvar(5).
+true
+
+?- integer(5).
+true
+
+?- float(2.5).
+true
+
+?- number(5).
+true
+
+?- atom(hello).
+true
+
+?- string("Hello").
+true
+
+Process exit code: 0

@@ -1,0 +1,22 @@
+SWI-Prolog version 11.0.1 for arm64-darwin
+Source: Prolog/likes.pl
+
+?- likes(mary,X).
+X = sue
+X = tom
+
+?- likes(john,mary).
+true
+
+?- likes(mary,tom).
+true
+
+?- likes(X,mary).
+X = john
+
+?- likes(X,Y).
+X = john, Y = mary
+X = mary, Y = sue
+X = mary, Y = tom
+
+Process exit code: 0

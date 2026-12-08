@@ -1,0 +1,10 @@
+Standard ML of New Jersey [Version 2026.2; 64-bit; August 14, 2026]
+- val factorial = <fn> : int -> int
+val it = 120 : int
+val it = 3628800 : int
+val gcd = <fn> : int * int -> int
+val it = 6 : int
+val it = 1 : int
+val it = 1 : int
+val it = 5 : int
+- 

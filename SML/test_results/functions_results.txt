@@ -1,0 +1,6 @@
+Standard ML of New Jersey [Version 2026.2; 64-bit; August 14, 2026]
+- val double = <fn> : int -> int
+val it = 444 : int
+val max = <fn> : int * int * int -> int
+val it = 3 : int
+- 
