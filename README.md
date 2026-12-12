@@ -254,6 +254,4 @@ The testing process covers:
 
 ---
 
-**Course:** CS361 – Programming Languages  
-**Semester:** Fall 2026  
-**University:** Pace University
+
