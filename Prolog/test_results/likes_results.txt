@@ -1,5 +1,3 @@
-SWI-Prolog version 11.0.1 for arm64-darwin
-Source: Prolog/likes.pl
 
 ?- likes(mary,X).
 X = sue

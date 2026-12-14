@@ -1,5 +1,3 @@
-SWI-Prolog version 11.0.1 for arm64-darwin
-Source: Prolog/arithmetic.pl
 Source file is empty. These are built-in example queries from the original attachment.
 
 ?- X = 3.

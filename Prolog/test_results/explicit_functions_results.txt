@@ -1,5 +1,3 @@
-SWI-Prolog version 11.0.1 for arm64-darwin
-Source: Prolog/explicit_functions.pl
 
 ?- f(0,X).
 X = 1

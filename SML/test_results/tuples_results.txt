@@ -1,4 +1,3 @@
-Standard ML of New Jersey [Version 2026.2; 64-bit; August 14, 2026]
 - val t1 = (1,2,3) : int * int * int
 val t2 = (4,(5.0,6)) : int * (real * int)
 val t3 = (7,8.0,"nine") : int * real * string
