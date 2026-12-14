@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> 918313098cc0b59bf2fcc4521b481af0da01f71b
 - val exp = <fn> : int * int -> int
 val exp1 = <fn> : int -> int -> int
 val it = 8 : int

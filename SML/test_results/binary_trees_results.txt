@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> 918313098cc0b59bf2fcc4521b481af0da01f71b
 - datatype 'a BinaryTree = bt of 'a * 'a BinaryTree * 'a BinaryTree | btempty
 val left_subtree = <fn> : 'a BinaryTree -> 'a BinaryTree
 val right_subtree = <fn> : 'a BinaryTree -> 'a BinaryTree
